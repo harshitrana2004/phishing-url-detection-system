@@ -1,0 +1,3 @@
+com\phishdetect\common\util\HashUtils.class
+com\phishdetect\common\constants\PhishDetectConstants.class
+com\phishdetect\common\util\UrlParser.class

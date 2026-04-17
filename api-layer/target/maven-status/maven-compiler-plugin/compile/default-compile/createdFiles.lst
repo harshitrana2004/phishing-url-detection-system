@@ -1,0 +1,5 @@
+com\phishdetect\api\config\AppConfig.class
+com\phishdetect\api\dto\ScanResponse.class
+com\phishdetect\api\controller\ScannerController.class
+com\phishdetect\api\dto\ScanRequest.class
+com\phishdetect\api\PhishDetectApplication.class

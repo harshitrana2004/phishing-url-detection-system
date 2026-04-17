@@ -1,0 +1,11 @@
+com\phishdetect\pipeline\collector\DataSourceAggregator.class
+com\phishdetect\pipeline\model\RawUrlRecord.class
+com\phishdetect\pipeline\preprocessor\DataCleaner.class
+com\phishdetect\pipeline\collector\OpenPhishCollector.class
+com\phishdetect\pipeline\collector\PhishTankCollector.class
+com\phishdetect\pipeline\preprocessor\UnicodeNormalizer.class
+com\phishdetect\pipeline\preprocessor\DatasetBalancer.class
+com\phishdetect\pipeline\DataPipelineOrchestrator.class
+com\phishdetect\pipeline\preprocessor\NonLatinScriptHandler$ScriptAnalysis.class
+com\phishdetect\pipeline\preprocessor\NonLatinScriptHandler.class
+com\phishdetect\pipeline\collector\PhishTankCollector$1.class

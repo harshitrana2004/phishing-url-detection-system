@@ -1,0 +1,13 @@
+com\phishdetect\features\tokenizer\CharLevelTokenizer.class
+com\phishdetect\features\cache\DnsCacheService$DnsResult.class
+com\phishdetect\features\cache\DnsCacheService.class
+com\phishdetect\features\cache\SslCacheService$SslResult.class
+com\phishdetect\features\extractor\WhoisFeatureExtractor.class
+com\phishdetect\features\cache\SslCacheService.class
+com\phishdetect\features\extractor\FeatureVectorBuilder.class
+com\phishdetect\features\extractor\SslFeatureExtractor.class
+com\phishdetect\features\model\FeatureVector.class
+com\phishdetect\features\extractor\DnsFeatureExtractor.class
+com\phishdetect\features\tokenizer\VocabBuilder.class
+com\phishdetect\features\extractor\LexicalFeatureExtractor.class
+com\phishdetect\features\cache\WhoisCacheService.class

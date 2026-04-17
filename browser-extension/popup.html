@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishDetect XAI Scanner</title>
+    <link rel="stylesheet" href="popup.css">
+    <!-- Load modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-panel">
+        <header>
+            <div class="logo">Shield<span>AI</span></div>
+            <div class="status-indicator"></div>
+        </header>
+
+        <main>
+            <div class="url-display" id="current-url" title="Click to view full URL">
+                Loading active tab URL...
+            </div>
+
+            <button id="scan-btn" class="primary-btn">
+                <span class="btn-text">Initiate Deep Scan</span>
+                <div class="spinner"></div>
+            </button>
+
+            <!-- Results Panel (Hidden by Default) -->
+            <div id="results-panel" class="hidden">
+                <div class="verdict-card">
+                    <h2 id="final-verdict">--</h2>
+                    <div class="score-ring">
+                        <svg>
+                            <circle class="score-bg" cx="40" cy="40" r="35"></circle>
+                            <circle class="score-progress" cx="40" cy="40" r="35"></circle>
+                        </svg>
+                        <div class="score-text" id="score-percentage">0%</div>
+                    </div>
+                </div>
+
+                <div class="xai-section">
+                    <h3>Attention Heatmap</h3>
+                    <p class="subtitle">Token-level focus of the deep learning model.</p>
+                    <div id="heatmap-container" class="heatmap-box">
+                        <!-- Spans injected via JS -->
+                    </div>
+                </div>
+
+                <div class="lime-section">
+                    <h3>Metadata Explanations (LIME)</h3>
+                    <ul id="lime-list" class="lime-list">
+                        <!-- List items injected via JS -->
+                    </ul>
+                </div>
+                
+                <div id="threat-intel-banner" class="threat-intel-banner hidden">
+                    ⚠️ Confirmed Malicious via External Threat Intel API (VirusTotal)
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            Model: Ensemble (Transformer + RF-LIME) | Execution: <span id="exec-time">--</span>ms
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

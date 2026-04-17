@@ -1,0 +1,8 @@
+com\phishdetect\ml\hybrid\EnsembleVoter.class
+com\phishdetect\ml\adversarial\AdversarialSampleGenerator.class
+com\phishdetect\ml\transformer\PhishingClassifier.class
+com\phishdetect\ml\transformer\PhishingClassifier$FeatureVectorTranslator.class
+com\phishdetect\ml\hybrid\RandomForestModule.class
+com\phishdetect\ml\hybrid\EnsembleVoter$EnsembleResult.class
+com\phishdetect\ml\threatintel\ThreatIntelEnricher.class
+com\phishdetect\ml\transformer\TransformerConfig.class
